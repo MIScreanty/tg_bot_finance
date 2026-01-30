@@ -1,0 +1,8 @@
+python-telegram-bot
+yahooquery
+pandas
+numpy
+scikit-learn
+statsmodels
+matplotlib
+tensorflow-cpu
